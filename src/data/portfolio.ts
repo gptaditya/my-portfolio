@@ -112,28 +112,6 @@ export const portfolioData = {
       ],
     },
     {
-      name: "Video Editing Platform",
-      github: "https://github.com/gptaditya",
-      live: "https://frontend-video-editing-app.vercel.app/",
-      techStack: [
-        "React.js",
-        "Next.js",
-        "Tailwind CSS",
-        "Video.js",
-        "Canvas API",
-        "Web APIs",
-      ],
-      description:
-        "A modern frontend video editing platform that allows users to edit videos directly in the browser.",
-      features: [
-        "Browser-based video editing",
-        "Real-time preview",
-        "Multiple filters and effects",
-        "Text overlays and transitions",
-        "Responsive design",
-      ],
-    },
-    {
       name: "MedAI",
       github: "https://github.com/gptaditya/MedAI",
       techStack: [
