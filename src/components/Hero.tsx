@@ -22,7 +22,7 @@ export default function Hero() {
                     className="bg-white/80 backdrop-blur-md shadow-md dark:bg-neutral-950/80 p-6 sm:p-8 md:p-12 rounded-2xl sm:rounded-3xl border border-white/10 shadow-2xl"
                 >
                     <h2 className="text-base sm:text-xl md:text-2xl font-medium text-blue-600 dark:text-blue-400 mb-3 sm:mb-4 tracking-wide uppercase">
-                        Hello, I'm
+                        Hello, I&apos;m
                     </h2>
                     <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold text-gray-900 dark:text-white mb-4 sm:mb-6 tracking-tight drop-shadow-sm">
                         {portfolioData.personal.name}

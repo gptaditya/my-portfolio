@@ -41,18 +41,18 @@ export default function Education() {
                                     <p className="text-sm sm:text-base text-blue-600 font-medium mb-1">{edu.institution}</p>
                                     <div className="flex flex-col sm:flex-row sm:justify-between gap-1 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
                                         <span>{edu.duration}</span>
-                                        <span className="font-semibold text-gray-700 dark:text-gray-300">Marks: {edu.marks}</span>
+                                        <span className="font-semibold text-gray-700 dark:text-gray-300">{edu.marks}</span>
                                     </div>
                                 </motion.div>
                             ))}
                         </div>
                     </div>
 
-                    {/* Achievements & Training */}
+                    {/* Achievements */}
                     <div>
                         <h3 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-white mb-6 sm:mb-8 flex items-center gap-2">
                             <Award className="text-purple-600 w-5 h-5 sm:w-6 sm:h-6" />
-                            Achievements & Training
+                            Achievements
                         </h3>
 
                         <div className="space-y-4 sm:space-y-6">
@@ -76,30 +76,6 @@ export default function Education() {
                                 </ul>
                             </div>
 
-                            {/* Training */}
-                            <div className="bg-white/80 backdrop-blur-md shadow-md dark:bg-neutral-950/80 p-4 sm:p-5 md:p-6 rounded-2xl">
-                                <h4 className="text-base sm:text-lg font-semibold text-gray-900 dark:text-white mb-3 sm:mb-4">Certifications & Training</h4>
-                                <div className="space-y-3 sm:space-y-4">
-                                    {portfolioData.training.map((train, index) => (
-                                        <motion.div
-                                            key={index}
-                                            initial={{ opacity: 0, x: 20 }}
-                                            whileInView={{ opacity: 1, x: 0 }}
-                                            viewport={{ once: true }}
-                                            transition={{ duration: 0.5, delay: index * 0.1 }}
-                                            className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2 border-b border-gray-200 dark:border-gray-700 last:border-0 pb-2 last:pb-0"
-                                        >
-                                            <div className="flex-1">
-                                                <p className="text-sm sm:text-base font-medium text-gray-900 dark:text-white">{train.name}</p>
-                                                <p className="text-xs sm:text-sm text-gray-500">{train.provider}</p>
-                                            </div>
-                                            <span className="text-xs sm:text-sm font-bold text-blue-600 bg-blue-50 dark:bg-blue-900/30 px-2 py-1 rounded self-start sm:self-auto">
-                                                {train.marks}
-                                            </span>
-                                        </motion.div>
-                                    ))}
-                                </div>
-                            </div>
                         </div>
                     </div>
                 </div>

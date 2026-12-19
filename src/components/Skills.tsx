@@ -24,23 +24,27 @@ export const skillIcon = {
     Python: { href: 'https://www.python.org', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg' },
     Redux: { href: 'https://redux.js.org', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg' },
     Hibernate: { href: 'https://hibernate.org/', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/hibernate/hibernate-original.svg' },
+    SpringSecurity: { href: 'https://spring.io/projects/spring-security', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg' },
     SpringMVC: { href: 'https://spring.io/projects/spring-framework', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg' },
     SpringBoot: { href: 'https://spring.io/projects/spring-boot', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg' },
+    Microservices: { href: 'https://microservices.io/', src: 'https://cdn.simpleicons.org/spring/green' },
+    RESTAPI: { href: 'https://restfulapi.net/', src: 'https://cdn.simpleicons.org/swagger/85EA2D' },
     PostgreSQL: { href: 'https://www.postgresql.org/', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg' },
     Git: { href: 'https://git-scm.com/', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg' },
+    Docker: { href: 'https://www.docker.com/', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg' },
     AWS: { href: 'https://aws.amazon.com/', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg', bg: 'bg-white' },
     JWT: { href: 'https://jwt.io/', src: 'https://cdn.simpleicons.org/jsonwebtokens/white' },
+    OAuth: { href: 'https://oauth.net/', src: 'https://cdn.simpleicons.org/auth0/EB5424' },
+    JUnit: { href: 'https://junit.org/', src: 'https://cdn.simpleicons.org/junit5/25A162' },
+    Mockito: { href: 'https://site.mockito.org/', src: 'https://cdn.simpleicons.org/mockito/78A641' },
+    Maven: { href: 'https://maven.apache.org/', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg' },
+    Gradle: { href: 'https://gradle.org/', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original.svg' },
+    Swagger: { href: 'https://swagger.io/', src: 'https://cdn.simpleicons.org/swagger/85EA2D' },
     Vercel: { href: 'https://vercel.com/', src: 'https://cdn.simpleicons.org/vercel/white' },
     Jest: { href: 'https://jestjs.io/', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/jest/jest-plain.svg' },
     Cypress: { href: 'https://www.cypress.io/', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/cypressio/cypressio-original.svg' },
     Storybook: { href: 'https://storybook.js.org/', src: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/storybook/storybook-original.svg' },
 };
-
-interface Skill {
-    name: string;
-    provider: string;
-    marks: string;
-}
 
 export default function Skills() {
     const container = {

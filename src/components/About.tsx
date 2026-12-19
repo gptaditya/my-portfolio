@@ -1,12 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Code, Palette } from "lucide-react";
 import Image from "next/image";
 
 export default function About() {
-    const javaSkills = ["Java", "SpringBoot", "SpringMVC", "Hibernate", "MySQL", "JPA", "REST API"];
-    const frontendSkills = ["React.js", "Next.js", "JavaScript", "HTML", "CSS", "TailwindCSS", "Redux", "Node.js", "Express.js", "MongoDB", "PostGresSQL"];
+    const javaSkills = ["Java", "Spring Boot", "Spring Security", "Hibernate", "Microservices", "MySQL", "PostgreSQL", "REST APIs"];
+    const frontendSkills = ["React.js", "Next.js", "JavaScript", "HTML", "CSS", "Tailwind CSS", "Docker", "AWS"];
 
     return (
         <section id="about" className="py-20 dark:bg-black">
@@ -46,8 +45,8 @@ export default function About() {
                             </h3>
                         </div>
                         <p className="text-sm sm:text-base text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-                            I am currently engaged in Java development, with expertise in Spring Boot, Spring MVC, and Hibernate.
-                            I specialize in building robust backend systems, RESTful APIs, and database management using MySQL.
+                            I design and deliver scalable backend services and secure RESTful APIs using Java, Spring Boot,
+                            Spring Security, and Hibernate. My experience includes MySQL, PostgreSQL, Docker, AWS EC2, and AWS S3.
                         </p>
                         <div className="mb-6">
                             <h4 className="text-sm sm:text-base font-semibold text-gray-900 dark:text-white mb-3">Key Skills:</h4>
@@ -93,12 +92,12 @@ export default function About() {
                                 />
                             </div>
                             <h3 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white">
-                                Full Stack(MERN) Enthusiast
+                                Full-Stack Developer
                             </h3>
                         </div>
                         <p className="text-sm sm:text-base text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-                            Passionate about creating beautiful, responsive, and high-performance user interfaces.
-                            I work with modern frameworks like React.js, Next.js, Node.js, Express.js, focusing on creating seamless user experiences.
+                            I build responsive, production-ready user interfaces with React.js and Next.js, integrating
+                            backend APIs into real-time dashboards and content management solutions.
                         </p>
                         <div className="mb-6">
                             <h4 className="text-sm sm:text-base font-semibold text-gray-900 dark:text-white mb-3">Key Skills:</h4>
