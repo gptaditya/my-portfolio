@@ -111,6 +111,50 @@ export const portfolioData = {
         "Browser transcription with Xenova Transformer",
       ],
     },
+    {
+      name: "Video Editing Platform",
+      github: "https://github.com/gptaditya",
+      live: "https://frontend-video-editing-app.vercel.app/",
+      techStack: [
+        "React.js",
+        "Next.js",
+        "Tailwind CSS",
+        "Video.js",
+        "Canvas API",
+        "Web APIs",
+      ],
+      description:
+        "A modern frontend video editing platform that allows users to edit videos directly in the browser.",
+      features: [
+        "Browser-based video editing",
+        "Real-time preview",
+        "Multiple filters and effects",
+        "Text overlays and transitions",
+        "Responsive design",
+      ],
+    },
+    {
+      name: "MedAI",
+      github: "https://github.com/gptaditya/MedAI",
+      techStack: [
+        "Spring Boot",
+        "Spring Security",
+        "Java",
+        "Python",
+        "RestTemplate",
+        "Machine Learning",
+        "MySQL",
+      ],
+      description:
+        "AI-driven web application offering predictive healthcare insights, secure authentication, video consultations, and payment processing.",
+      features: [
+        "User authentication and secure login",
+        "REST API integration with Python",
+        "Disease prediction",
+        "Database management with MySQL",
+        "Full-stack development",
+      ],
+    },
   ],
   education: [
     {
@@ -124,6 +168,12 @@ export const portfolioData = {
       institution: "GIC Gangabhogpur",
       duration: "2020 - 2021",
       marks: "448/500",
+    },
+    {
+      degree: "High School Education (PCM)",
+      institution: "GIC Gangabhogpur",
+      duration: "2018 - 2019",
+      marks: "88.2%",
     },
   ],
   achievements: [
